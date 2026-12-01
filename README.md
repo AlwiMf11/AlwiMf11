@@ -1,7 +1,7 @@
 
- <img src="https://js-readme-typing-svg.vercel.app/svg?lines=Hey+there!+I'm+Alwi+Ma'ruf+%F0%9F%91%8B%3BWelcome+to+my+GitHub+Profile!+%F0%9F%9A%80%3BLet's+build+something+amazing+together!+%E2%9C%A8&fontFamily=Fira+Code&fontSize=32&fontWeight=500&color=00BFFF&background=transparent&width=940&height=100&printSpeed=12&eraseSpeed=8&delayBetweenLines=1400&typingMode=expand&eraseMode=fade&cursorStyle=none&horizontalAlign=center&verticalAlign=middle&repeat=true" alt="Typing SVG" />
-
-
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=26&duration=3000&pause=1200&color=00BFFF&center=false&vCenter=false&repeat=true&width=900&height=55&lines=Hey+there!+I'm+Alwi+Ma'ruf+%F0%9F%91%8B;Welcome+to+my+GitHub+Profile!+%F0%9F%9A%80;Let's+build+something+amazing+together!+%E2%9C%A8" alt="Typing SVG" />
+  
+---
 <div align="left">
   <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="700">
 
