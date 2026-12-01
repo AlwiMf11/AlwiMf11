@@ -1,5 +1,5 @@
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=2800&pause=2000&color=40C4FF&center=false&vCenter=true&width=940&lines=Hey+there!+I%27m+Andi+Sero+%F0%9F%91%8B;Welcome+to+my+GitHub+Profile!+%F0%9F%9A%80;Let%27s+build+something+amazing+together!+%E2%9C%A8" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=2800&pause=2000&color=40C4FF&center=false&vCenter=true&width=940&lines=Hey+there!+I%27m+Alwi+Ma'ruf+%F0%9F%91%8B;Welcome+to+my+GitHub+Profile!+%F0%9F%9A%80;Let%27s+build+something+amazing+together!+%E2%9C%A8" alt="Typing SVG" />
 
   
 <div align="left">
@@ -60,9 +60,6 @@
 ### Thanks for visiting my profile! 🚀
 
 ![Visitor Count](https://komarev.com/ghpvc/?username=AlwiMf11&color=blueviolet)
-
-<img src="https://raw.githubusercontent.com/Trilokia/Trilokia/379277808c61ef204768a61bbc5d25bc7798ccf1/bottom_header.svg" />
-
 </div>
 
 
