@@ -1,5 +1,5 @@
 
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=2800&pause=2000&color=A177DC&center=true&vCenter=true&width=940&lines=Hey+there!+I'Alwi+Ma'ruf+%F0%9F%91%8B;Welcome+to+my+GitHub+Profile!+%F0%9F%9A%80;Let's+build+something+amazing+together!+%E2%9C%A8" alt="Typing SVG" />
+ <img src="https://js-readme-typing-svg.vercel.app/svg?lines=Hey+there!+I'm+Alwi+Ma'ruf+%F0%9F%91%8B%3BWelcome+to+my+GitHub+Profile!+%F0%9F%9A%80%3BLet's+build+something+amazing+together!+%E2%9C%A8&fontFamily=Fira+Code&fontSize=32&fontWeight=500&color=00BFFF&background=transparent&width=940&height=100&printSpeed=12&eraseSpeed=8&delayBetweenLines=1400&typingMode=expand&eraseMode=fade&cursorStyle=none&horizontalAlign=center&verticalAlign=middle&repeat=true" alt="Typing SVG" />
 
 
 <div align="left">
@@ -30,21 +30,22 @@
 
 **Tools & Platforms:**
 
-![Android Studio](https://img.shields.io/badge/-Android%20Studio-3DDC84?style=flat&logo=android-studio&logoColor=white)
-![VS Code](https://img.shields.io/badge/-VS%20Code-007ACC?style=flat&logo=visual-studio-code)
-![Postman](https://img.shields.io/badge/-Postman-FF6C37?style=flat&logo=postman&logoColor=white)
-![DBeaver](https://img.shields.io/badge/-DBeaver-382923?style=flat&logo=dbeaver&logoColor=white)
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat&logo=mysql)
-![SQL Server](https://img.shields.io/badge/-SQL%20Server-CC2927?style=flat&logo=microsoft-sql-server)
-![Oracle Database](https://img.shields.io/badge/-Oracle%20Database-F80000?style=flat&logo=oracle&logoColor=white)
-![Oracle EBS](https://img.shields.io/badge/-Oracle%20EBS-C74634?style=flat&logo=oracle&logoColor=white)
-![Firebase](https://img.shields.io/badge/-Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github&logoColor=white)
-![Figma](https://img.shields.io/badge/-Figma-F24E1E?style=flat&logo=figma&logoColor=white)
-![XAMPP](https://img.shields.io/badge/-XAMPP-FB7A24?style=flat&logo=xampp&logoColor=white)
-![Laragon](https://img.shields.io/badge/-Laragon-0E83CD?style=flat&logo=laragon&logoColor=white)
-![IntelliJ IDEA](https://img.shields.io/badge/-IntelliJ%20IDEA-000000?style=flat&logo=intellijidea&logoColor=white)
+![Android Studio](https://img.shields.io/badge/-Android%20Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white)
+![VS Code](https://img.shields.io/badge/-VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+![Postman](https://img.shields.io/badge/-Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![DBeaver](https://img.shields.io/badge/-DBeaver-382923?style=for-the-badge&logo=dbeaver&logoColor=white)
+![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/-SQL%20Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
+![Oracle Database](https://img.shields.io/badge/-Oracle%20Database-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+![Oracle EBS](https://img.shields.io/badge/-Oracle%20EBS-C74634?style=for-the-badge&logo=oracle&logoColor=white)
+![Firebase](https://img.shields.io/badge/-Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Git](https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Figma](https://img.shields.io/badge/-Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![XAMPP](https://img.shields.io/badge/-XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white)
+![Laragon](https://img.shields.io/badge/-Laragon-0E83CD?style=for-the-badge&logo=laragon&logoColor=white)
+![IntelliJ IDEA](https://img.shields.io/badge/-IntelliJ%20IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
+
 
 ---
 
