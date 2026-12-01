@@ -1,7 +1,7 @@
 
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=24&duration=2800&pause=1500&color=00BFFF&center=false&vCenter=true&width=1000&height=65&repeat=true&lines=Hey+there!+I'm+Alwi+Ma'ruf+%F0%9F%91%8B;Welcome+to+my+GitHub+Profile!+%F0%9F%9A%80;Let's+build+something+amazing+together!+%E2%9C%A8" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=2800&pause=2000&color=40C4FF&center=false&vCenter=true&width=940&lines=Hey+there!+I%27m+Andi+Sero+%F0%9F%91%8B;Welcome+to+my+GitHub+Profile!+%F0%9F%9A%80;Let%27s+build+something+amazing+together!+%E2%9C%A8" alt="Typing SVG" />
+
   
----
 <div align="left">
   <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="700">
 
