@@ -10,6 +10,7 @@
 💻 Passionate about building efficient and user-friendly applications  
 📱 Specialized in web & mobile app development, MES (Manufacturing Execution System), ERP SAP and IT Technical Support
 </div>
+
 ---
 
 
